@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shekhar Jain - Professional Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+        }
+
+        .executive-summary {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #3498db;
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+
+        .experience-item {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 5px solid #e74c3c;
+        }
+
+        .company-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .company-name {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .duration {
+            color: #7f8c8d;
+            font-weight: 500;
+        }
+
+        .position {
+            font-size: 1.1em;
+            color: #e74c3c;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .achievements {
+            list-style: none;
+        }
+
+        .achievements li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .achievements li:before {
+            content: "▶";
+            color: #3498db;
+            position: absolute;
+            left: 0;
+        }
+
+        .education-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 5px solid #27ae60;
+        }
+
+        .degree {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .institution {
+            color: #27ae60;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #9b59b6;
+        }
+
+        .skill-category h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background: #3498db;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        .publications-link {
+            background: #e8f4fd;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #3498db;
+            margin-top: 15px;
+        }
+
+        .publications-link a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .publications-link a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .contact-info {
+                gap: 15px;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .company-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile-card">
+            <div class="header">
+                <h1>SHEKHAR JAIN</h1>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <span>shekharjain80@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📱</span>
+                        <span>(713) 582-0812</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <span>Houston, TX</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="section">
+                    <h2>Executive Summary</h2>
+                    <div class="executive-summary">
+                        Experienced professional with leadership experience in technology development and deployment at energy majors. Proficient in developing physics based models and competent in using machine learning to develop and deploy new technologies and solve business problems.
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Professional Experience</h2>
+                    
+                    <div class="experience-item">
+                        <div class="company-header">
+                            <div class="company-name">ExxonMobil</div>
+                            <div class="duration">March 2019 – Present</div>
+                        </div>
+                        <div class="position">Team Lead</div>
+                        <ul class="achievements">
+                            <li>Lead and manage the thermodynamics modeling team with an annual budget of $1 million to guide the Low Carbon Solutions business on technologies for energy transition. Define and execute the vision and strategy of the team in alignment with the management.</li>
+                            <li>Developed hybrid models to enable process concepts producing new biofuels for decarbonization and biodegradable polymers for sustainability. These hybrid models combine physics based models with machine learning to deliver computationally efficient predictive solutions within the physical constraints of the process.</li>
+                            <li>Built deep neural networks in TensorFlow 2.0 that predict physical models' parameters for new biofuels and biodegradable polymer molecules with only their molecular descriptions, enabling evaluation of various process concepts and saving millions of dollars in synthesis and experimental measurements.</li>
+                            <li>Developed machine learning models to evaluate processes for carbon capture from fixed point sources and direct air capture. These deep neural network models are computationally very efficient in predicting carbon dioxide capacity of novel amines to guide carbon capture technologies.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="company-header">
+                            <div class="company-name">Shell</div>
+                            <div class="duration">January 2009 – February 2019</div>
+                        </div>
+                        <div class="position">Program Lead</div>
+                        <ul class="achievements">
+                            <li>Led and managed the asphaltene technology program with an annual budget of $1 million to develop and deploy technologies for asphaltene management in Deepwater oil & gas assets.</li>
+                            <li>Deployed technologies such as asphaltene deposition model that enabled progressive asphaltene management strategies to save millions in CAPEX and OPEX for Deepwater projects and assets in Gulf of Mexico.</li>
+                            <li>Initiated 'Digital Fluid' project to develop machine learning models for predicting reservoir fluid properties for cost effective project developments in Deepwater by saving time and money in collecting high quality downhole fluid samples and experimental tests.</li>
+                            <li>Developed the asphaltene stability map using Machine learning to evaluate asphaltene risks for new projects in Deepwater. The stability map quickly evaluates if asphaltene risk is anticipated and whether asphaltene management strategies are required in the project design.</li>
+                        </ul>
+                        
+                        <div class="position" style="margin-top: 20px;">Process Engineer</div>
+                        <ul class="achievements">
+                            <li>Developed and implemented physics based thermodynamic models in process simulators to support oil & gas producing assets and chemicals plant in Asia-Pacific.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="company-header">
+                            <div class="company-name">Dow Chemical Company</div>
+                            <div class="duration">May 2007 – July 2007</div>
+                        </div>
+                        <div class="position">Intern</div>
+                        <ul class="achievements">
+                            <li>Developed and implemented a physical model to guide synthesis of highly optimized block copolymer compatibilizers that greatly enhanced the impact strength of Dow Chemical's high specialty elastomers.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Education</h2>
+                    
+                    <div class="education-item">
+                        <div class="degree">PhD in Chemical Engineering</div>
+                        <div class="institution">Rice University</div>
+                        <div class="duration">August 2004 – December 2008 | CGPA: 3.7/4.0</div>
+                        <p style="margin-top: 10px;"><strong>Thesis:</strong> "Molecular modeling and molecular simulations of inhomogeneous complex fluids." Developed physics based models for confined complex molecules and implemented in FORTRAN with extensive use of Newton-Raphson for solving implicit non-linear equations and least squares method for parameters regression.</p>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="degree">M. Tech. and B. Tech. in Chemical Engineering</div>
+                        <div class="institution">IIT Delhi, India</div>
+                        <div class="duration">August 1999 – May 2004 | CGPA: 3.5/4.0</div>
+                        <p style="margin-top: 10px;">Completed computer science courses in data structures and object oriented programming.</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Skills & Expertise</h2>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Programming & Tools</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">MATLAB</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">FORTRAN</span>
+                                <span class="skill-tag">SQL</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>Machine Learning</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">TensorFlow 2.0</span>
+                                <span class="skill-tag">Scikit-Learn</span>
+                                <span class="skill-tag">Neural Networks</span>
+                                <span class="skill-tag">Support Vector Machines</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>Technical Expertise</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Physics-based Modeling</span>
+                                <span class="skill-tag">Thermodynamics</span>
+                                <span class="skill-tag">Process Simulation</span>
+                                <span class="skill-tag">Molecular Modeling</span>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h3>Leadership & Communication</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Team Leadership</span>
+                                <span class="skill-tag">Project Management</span>
+                                <span class="skill-tag">Technical Writing</span>
+                                <span class="skill-tag">Cross-cultural Collaboration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Publications & Achievements</h2>
+                    <div class="executive-summary">
+                        <strong>Academic Contributions:</strong> 2 Patents, 2 Book chapters, 10+ Journal articles and conference talks
+                        <div class="publications-link">
+                            <a href="https://scholar.google.com/citations?user=sCbz-3IAAAAJ&hl=en" target="_blank">
+                                View Google Scholar Profile →
+                            </a>
+                        </div>
+                        <p style="margin-top: 15px;"><strong>Professional Recognition:</strong> Technical reviewer for Journals and member of professional societies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
