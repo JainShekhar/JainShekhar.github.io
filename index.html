@@ -44,6 +44,7 @@
             font-size: 2.5em;
             margin-bottom: 10px;
             font-weight: 300;
+            letter-spacing: 1px;
         }
 
         .contact-info {
@@ -58,6 +59,15 @@
             display: flex;
             align-items: center;
             gap: 8px;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
         }
 
         .content {
@@ -98,7 +108,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 15px;
+            margin-bottom: 5px;
             flex-wrap: wrap;
         }
 
@@ -108,16 +118,28 @@
             color: #2c3e50;
         }
 
-        .duration {
+        .location {
             color: #7f8c8d;
             font-weight: 500;
+        }
+
+        .position-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
         }
 
         .position {
             font-size: 1.1em;
             color: #e74c3c;
             font-weight: 600;
-            margin-bottom: 15px;
+        }
+
+        .duration {
+            color: #7f8c8d;
+            font-weight: 500;
         }
 
         .achievements {
@@ -135,6 +157,8 @@
             color: #3498db;
             position: absolute;
             left: 0;
+            font-size: 0.8em;
+            top: 4px;
         }
 
         .education-item {
@@ -143,6 +167,13 @@
             border-radius: 10px;
             margin-bottom: 15px;
             border-left: 5px solid #27ae60;
+        }
+
+        .edu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
         }
 
         .degree {
@@ -160,7 +191,7 @@
 
         .skills-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 20px;
         }
 
@@ -192,204 +223,156 @@
             font-weight: 500;
         }
 
-        .publications-link {
-            background: #e8f4fd;
-            padding: 15px;
-            border-radius: 8px;
-            border-left: 5px solid #3498db;
-            margin-top: 15px;
-        }
-
-        .publications-link a {
-            color: #3498db;
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        .publications-link a:hover {
-            text-decoration: underline;
-        }
-
         @media (max-width: 768px) {
-            .container {
-                padding: 10px;
-            }
-            
-            .header {
-                padding: 30px 20px;
-            }
-            
-            .header h1 {
-                font-size: 2em;
-            }
-            
-            .contact-info {
-                gap: 15px;
-            }
-            
-            .content {
-                padding: 20px;
-            }
-            
-            .company-header {
+            .container { padding: 10px; }
+            .header { padding: 30px 20px; }
+            .header h1 { font-size: 2em; }
+            .contact-info { gap: 15px; }
+            .content { padding: 20px; }
+            .company-header, .position-header, .edu-header {
                 flex-direction: column;
                 align-items: flex-start;
             }
+            .skills-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="profile-card">
-            <div class="header">
+            <header class="header">
                 <h1>SHEKHAR JAIN</h1>
                 <div class="contact-info">
                     <div class="contact-item">
                         <span>📧</span>
-                        <span>shekharjain80@gmail.com</span>
+                        <a href="mailto:shekharjain80@gmail.com">shekharjain80@gmail.com</a>
                     </div>
                     <div class="contact-item">
                         <span>📱</span>
                         <span>(713) 582-0812</span>
                     </div>
                     <div class="contact-item">
-                        <span>📍</span>
-                        <span>Houston, TX</span>
+                        <span>🎓</span>
+                        <a href="YOUR_GOOGLE_SCHOLAR_URL_HERE" target="_blank">Google Scholar</a>
                     </div>
                 </div>
-            </div>
+            </header>
 
             <div class="content">
-                <div class="section">
+                <section class="section">
                     <h2>Executive Summary</h2>
                     <div class="executive-summary">
-                        Experienced professional with leadership experience in technology development and deployment at energy majors. Proficient in developing physics based models and competent in using machine learning to develop and deploy new technologies and solve business problems.
+                        Applied Science leader who sets the product vision and leads teams to deliver production ready — ML, optimization, and Generative AI systems with measurable business impact at global scale.
                     </div>
-                </div>
+                </section>
 
-                <div class="section">
+                <section class="section">
                     <h2>Professional Experience</h2>
                     
                     <div class="experience-item">
                         <div class="company-header">
-                            <div class="company-name">ExxonMobil</div>
-                            <div class="duration">March 2019 – Present</div>
+                            <span class="company-name">Amazon</span>
+                            <span class="location">Seattle, WA</span>
                         </div>
-                        <div class="position">Team Lead</div>
+                        <div class="position-header">
+                            <span class="position">Senior Applied Scientist</span>
+                            <span class="duration">May 2022 – Present</span>
+                        </div>
                         <ul class="achievements">
-                            <li>Lead and manage the thermodynamics modeling team with an annual budget of $1 million to guide the Low Carbon Solutions business on technologies for energy transition. Define and execute the vision and strategy of the team in alignment with the management.</li>
-                            <li>Developed hybrid models to enable process concepts producing new biofuels for decarbonization and biodegradable polymers for sustainability. These hybrid models combine physics based models with machine learning to deliver computationally efficient predictive solutions within the physical constraints of the process.</li>
-                            <li>Built deep neural networks in TensorFlow 2.0 that predict physical models' parameters for new biofuels and biodegradable polymer molecules with only their molecular descriptions, enabling evaluation of various process concepts and saving millions of dollars in synthesis and experimental measurements.</li>
-                            <li>Developed machine learning models to evaluate processes for carbon capture from fixed point sources and direct air capture. These deep neural network models are computationally very efficient in predicting carbon dioxide capacity of novel amines to guide carbon capture technologies.</li>
+                            <li>Built a product demand (time series) forecasting model for emerging markets using CatBoost with quantile regression, delivering up to $2.4M+ LTFCF impact.</li>
+                            <li>Developed an ML model for carton quantity anomaly detection, reducing vendor reversals by 40% and driving $12M+ annual GMS uplift.</li>
+                            <li>Designed core time series anomaly detection engine using Robust Random Cut Forest, improving product availability.</li>
+                            <li>Led central coordinator for Automated Planning System using distributed optimization for fulfillment center capacity planning.</li>
+                            <li>Drove multi-million Generative AI initiatives through multi-agent LLM systems for intent identification and automated data analytics.</li>
                         </ul>
                     </div>
 
                     <div class="experience-item">
                         <div class="company-header">
-                            <div class="company-name">Shell</div>
-                            <div class="duration">January 2009 – February 2019</div>
+                            <span class="company-name">ExxonMobil</span>
+                            <span class="location">Houston, TX</span>
                         </div>
-                        <div class="position">Program Lead</div>
+                        <div class="position-header">
+                            <span class="position">Team Lead</span>
+                            <span class="duration">March 2019 – May 2022</span>
+                        </div>
                         <ul class="achievements">
-                            <li>Led and managed the asphaltene technology program with an annual budget of $1 million to develop and deploy technologies for asphaltene management in Deepwater oil & gas assets.</li>
-                            <li>Deployed technologies such as asphaltene deposition model that enabled progressive asphaltene management strategies to save millions in CAPEX and OPEX for Deepwater projects and assets in Gulf of Mexico.</li>
-                            <li>Initiated 'Digital Fluid' project to develop machine learning models for predicting reservoir fluid properties for cost effective project developments in Deepwater by saving time and money in collecting high quality downhole fluid samples and experimental tests.</li>
-                            <li>Developed the asphaltene stability map using Machine learning to evaluate asphaltene risks for new projects in Deepwater. The stability map quickly evaluates if asphaltene risk is anticipated and whether asphaltene management strategies are required in the project design.</li>
-                        </ul>
-                        
-                        <div class="position" style="margin-top: 20px;">Process Engineer</div>
-                        <ul class="achievements">
-                            <li>Developed and implemented physics based thermodynamic models in process simulators to support oil & gas producing assets and chemicals plant in Asia-Pacific.</li>
+                            <li>Managed thermodynamics modeling team with $1M budget to guide Low Carbon Solutions business.</li>
+                            <li>Developed hybrid physics-ML models in TensorFlow 2.0 for biofuels and biodegradable polymers.</li>
+                            <li>Built deep neural network models to evaluate carbon capture technologies.</li>
                         </ul>
                     </div>
 
                     <div class="experience-item">
                         <div class="company-header">
-                            <div class="company-name">Dow Chemical Company</div>
-                            <div class="duration">May 2007 – July 2007</div>
+                            <span class="company-name">Shell</span>
+                            <span class="location">Houston, TX</span>
                         </div>
-                        <div class="position">Intern</div>
+                        <div class="position-header">
+                            <span class="position">Program Lead</span>
+                            <span class="duration">January 2009 – February 2019</span>
+                        </div>
                         <ul class="achievements">
-                            <li>Developed and implemented a physical model to guide synthesis of highly optimized block copolymer compatibilizers that greatly enhanced the impact strength of Dow Chemical's high specialty elastomers.</li>
+                            <li>Managed $1M asphaltene technology program for Deepwater oil & gas assets.</li>
+                            <li>Deployed MATLAB-based predictive models saving millions in CAPEX/OPEX for Gulf of Mexico projects.</li>
+                            <li>Initiated 'Digital Fluid' project using SVR and SVM in Scikit-Learn to predict reservoir fluid properties.</li>
                         </ul>
                     </div>
-                </div>
+                </section>
 
-                <div class="section">
+                <section class="section">
                     <h2>Education</h2>
-                    
                     <div class="education-item">
-                        <div class="degree">PhD in Chemical Engineering</div>
+                        <div class="edu-header">
+                            <div class="degree">PhD in Chemical Engineering</div>
+                            <div class="duration">Aug 2004 – Dec 2008</div>
+                        </div>
                         <div class="institution">Rice University</div>
-                        <div class="duration">August 2004 – December 2008 | CGPA: 3.7/4.0</div>
-                        <p style="margin-top: 10px;"><strong>Thesis:</strong> "Molecular modeling and molecular simulations of inhomogeneous complex fluids." Developed physics based models for confined complex molecules and implemented in FORTRAN with extensive use of Newton-Raphson for solving implicit non-linear equations and least squares method for parameters regression.</p>
+                        <div>CGPA: 3.7/4.0</div>
                     </div>
-
                     <div class="education-item">
-                        <div class="degree">M. Tech. and B. Tech. in Chemical Engineering</div>
-                        <div class="institution">IIT Delhi, India</div>
-                        <div class="duration">August 1999 – May 2004 | CGPA: 3.5/4.0</div>
-                        <p style="margin-top: 10px;">Completed computer science courses in data structures and object oriented programming.</p>
+                        <div class="edu-header">
+                            <div class="degree">M. Tech. and B. Tech. in Chemical Engineering</div>
+                            <div class="duration">Aug 1999 – May 2004</div>
+                        </div>
+                        <div class="institution">IIT Delhi</div>
+                        <div>CGPA: 3.5/4.0</div>
                     </div>
-                </div>
+                </section>
 
-                <div class="section">
-                    <h2>Skills & Expertise</h2>
+                <section class="section">
+                    <h2>Skills & Interests</h2>
                     <div class="skills-grid">
                         <div class="skill-category">
-                            <h3>Programming & Tools</h3>
+                            <h3>Core Expertise</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">MATLAB</span>
-                                <span class="skill-tag">Python</span>
-                                <span class="skill-tag">FORTRAN</span>
-                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">Technical Leadership</span>
+                                <span class="skill-tag">Generative AI</span>
+                                <span class="skill-tag">LLMs & MLLMs</span>
+                                <span class="skill-tag">SFT & RL Training</span>
+                                <span class="skill-tag">Anomaly Detection</span>
+                                <span class="skill-tag">Time Series Forecasting</span>
                             </div>
                         </div>
-                        
-                        <div class="skill-category">
-                            <h3>Machine Learning</h3>
+                        <div class="skill-category" style="border-left-color: #e67e22;">
+                            <h3>Interests</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">TensorFlow 2.0</span>
-                                <span class="skill-tag">Scikit-Learn</span>
-                                <span class="skill-tag">Neural Networks</span>
-                                <span class="skill-tag">Support Vector Machines</span>
-                            </div>
-                        </div>
-                        
-                        <div class="skill-category">
-                            <h3>Technical Expertise</h3>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Physics-based Modeling</span>
-                                <span class="skill-tag">Thermodynamics</span>
-                                <span class="skill-tag">Process Simulation</span>
-                                <span class="skill-tag">Molecular Modeling</span>
-                            </div>
-                        </div>
-                        
-                        <div class="skill-category">
-                            <h3>Leadership & Communication</h3>
-                            <div class="skill-tags">
-                                <span class="skill-tag">Team Leadership</span>
-                                <span class="skill-tag">Project Management</span>
-                                <span class="skill-tag">Technical Writing</span>
-                                <span class="skill-tag">Cross-cultural Collaboration</span>
+                                <span class="skill-tag" style="background: #e67e22;">Reliable AI</span>
+                                <span class="skill-tag" style="background: #e67e22;">Steerable AI</span>
+                                <span class="skill-tag" style="background: #e67e22;">Impactful Real-World AI</span>
                             </div>
                         </div>
                     </div>
-                </div>
+                </section>
 
-                <div class="section">
+                <section class="section">
                     <h2>Publications & Achievements</h2>
-                    <div class="executive-summary">
-                        <strong>Academic Contributions:</strong> 2 Patents, 2 Book chapters, 10+ Journal articles and conference talks
-                        <div class="publications-link">
-                            <a href="https://scholar.google.com/citations?user=sCbz-3IAAAAJ&hl=en" target="_blank">
-                                View Google Scholar Profile →
-                            </a>
-                        </div>
-                        <p style="margin-top: 15px;"><strong>Professional Recognition:</strong> Technical reviewer for Journals and member of professional societies.</p>
-                    </div>
-                </div>
+                    <ul class="achievements">
+                        <li>2 Patents, 2 Book chapters, 15+ Journal articles and conference talks.</li>
+                        <li>Published in Amazon top internal conferences — Consumer Science Summit (CSS) and Amazon Machine Learning Conference (AMLC).</li>
+                        <li>Technical reviewer for multiple academic journals and member of professional societies.</li>
+                    </ul>
+                </section>
             </div>
         </div>
     </div>
